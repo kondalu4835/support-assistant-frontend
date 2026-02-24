@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Env files (both frontend + backend)
+.env
+.env.local
+
+# Database
+data/
+*.db
+*.sqlite
+
+# Builds
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
